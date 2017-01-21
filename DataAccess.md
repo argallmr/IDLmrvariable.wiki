@@ -5,7 +5,6 @@ A MrVariable's data can be accessed and altered in a variety of ways. First, wit
  * [GetData & SetData](https://github.com/argallmr/IDLmrvariable/wiki/DataAccess#getdata--setdata)
  * [Bracket Overloading](https://github.com/argallmr/IDLmrvariable/wiki/DataAccess#bracket-overloading)
    * [Element Zero](https://github.com/argallmr/IDLmrvariable/wiki/DataAccess#element-zero)
- * [Bracket Overloading](https://github.com/argallmr/IDLmrvariable/wiki/DataAccess#bracket-overloading)
  * [DATA Attribute](https://github.com/argallmr/IDLmrvariable/wiki/DataAccess#data-attribute)
 
 -----------------------------------------------------------------------
