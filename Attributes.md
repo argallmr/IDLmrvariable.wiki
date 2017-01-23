@@ -189,7 +189,45 @@ Print, mrvar['non_existent_attr']
 
 -----------------------------------------------------------------
 
-## 5. Delete
+## 5. Copy
+Attributes can be copied from one MrVariable to another. One, some, or all of the attributes can be copied at a single go.
+
+```
+;Create a new variable and copy a single attribute
+mrvar2 = MrVariable()
+mrvar -> CopyAttrTo, mrvar2, 'Attr1'
+mrvar2 -> Help
+"MrVariable"   <194 (MRVARIABLE)>  UNDEFINE = Array[0]
+  Attr1    My 1st Attribute!
+
+;Copy two more attributes
+mrvar -> CopyAttrTo, mrvar2, ['Attr2', 'HashAttr3']
+"MrVariable"   <194 (MRVARIABLE)>  UNDEFINE = Array[0]
+  Attr1        My 1st Attribute!
+  Attr2        I changed it!
+  HashAttr3    [0.550798,0.0707249,0.708148,0.839949]
+
+;Copy all attributes
+;   - Not that since we have already copied several, we need to set the OVERWRITE keyword
+mrvar -> CopyAttrTo, mrvar2, /OVERWRITE
+"MrVariable"   <194 (MRVARIABLE)>  UNDEFINE = Array[0]
+  Attr1                My 1st Attribute!
+  Attr2                I changed it!
+  HashAttr1            First Hash Attribute!
+  HashAttr2            15.000000
+  HashAttr3            [0.550798,0.0707249,0.708148,0.839949]
+  ListAttr1            First List Attribute!
+  ListAttr2            0
+  ListAttr3            [0,1,2,3,4,5]
+  STRUCTATTR1          First Structure Attribute!
+  STRUCTATTR2          [AAA,BBB,CCC]
+  STRUCTATTR3          [0,0,0,0]
+  non_existent_attr    Well, it definitely exists now.
+```
+
+-----------------------------------------------------------------
+
+## 6. Delete
 To delete attributes, send the names of the attributes you wish to delete to the `DeleteAttr` method. We will remove the structure attributes.
 
 ```
