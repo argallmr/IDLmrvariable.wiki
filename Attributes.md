@@ -2,12 +2,12 @@
 
 MrVariables have attributes that serve as metadata. This page will describe how to create, alter, retrieve, copy, and delete variable attribute data.
 
-1. [Create](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#create)
-2. [View](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#view)
-3. [Retrieve](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#retrieve)
-4. [Alter](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#alter)
-5. [Copy](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#copy)
-6. [Delete](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#delete)
+1. [Create](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#1-create)
+2. [View](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#2-view)
+3. [Retrieve](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#3-retrieve)
+4. [Alter](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#4-alter)
+5. [Copy](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#5-copy)
+6. [Delete](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#6-delete)
 
 -------------------------------------------------------------------
 
@@ -150,10 +150,10 @@ print, attrValue
 -----------------------------------------------------------------
 
 ## 4. Alter
-In [Section 1](), we got a glimpse of altering attribute values with bracket overloading. We will repeat the example here and also demonstrate the `SetAttrValue` method.
+In [Section 1.2](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#12-bracket-overloading), we got a glimpse of altering attribute values with bracket overloading. We will repeat the example here and also demonstrate the `SetAttrValue` method.
 
 ### 4.1 `SetAttrValue` Method
-The `SetAttrMethod` allows you to set attribute values. It accepts single attribute name-value pairs, or multiple pairs passed in through complex datatypes, as in [Section 1.3](). Here, we simply demonstrate setting a single attribute.
+The `SetAttrMethod` allows you to set attribute values. It accepts single attribute name-value pairs, or multiple pairs passed in through complex datatypes, as in [Section 1.3](https://github.com/argallmr/IDLmrvariable/wiki/Attributes#13-complex-datatypes). Here, we simply demonstrate setting a single attribute.
 
 ```
 ;Save the old attribute value for confirmation
