@@ -1,12 +1,12 @@
 # Math Operations
 
-Another useful feature of MrVariables is that you can perform math operations on them (again, see the [IDL_Object](http://www.harrisgeospatial.com/docs/IDL_Object.html) overloading methods). The `+`, `-`, `*`, `/`, `^`, `MOD`, `#`, and `##` operators work as they would with any other variable. You can operatate one MrVariable on another or a MrVariable on a regular IDL variable. The result is always a new MrVariable. I will demonstrate all cases with the addition operator (`+`), then work exclusively with MrVariables from then on.
+Another useful feature of MrVariables is that you can perform math operations on them (again, see the [IDL_Object](http://www.harrisgeospatial.com/docs/IDL_Object.html) overloading methods). The `+`, `-`, `*`, `/`, `^`, `MOD`, `#`, and `##` operators work as they would with any other variable. You can operate one MrVariable on another or a MrVariable on a regular IDL variable. The result is always a new MrVariable. I will demonstrate all cases with the addition operator (`+`), then work exclusively with MrVariables from then on.
 
  1. [Arithmetic](https://github.com/argallmr/IDLmrvariable/wiki/Math#1-arithmetic)
-     1. [Addition](https://github.com/argallmr/IDLmrvariable/wiki/Math#11-addition)
-     2. [Subtraction](https://github.com/argallmr/IDLmrvariable/wiki/Math#12-subtraction)
-     3. [Multiplication](https://github.com/argallmr/IDLmrvariable/wiki/Math#13-multiplication)
-     4. [Division](https://github.com/argallmr/IDLmrvariable/wiki/Math#14-division)
+     1. [Add](https://github.com/argallmr/IDLmrvariable/wiki/Math#11-addition)
+     2. [Subtract](https://github.com/argallmr/IDLmrvariable/wiki/Math#12-subtraction)
+     3. [Multiply](https://github.com/argallmr/IDLmrvariable/wiki/Math#13-multiplication)
+     4. [Divide](https://github.com/argallmr/IDLmrvariable/wiki/Math#14-division)
      5. [Power](https://github.com/argallmr/IDLmrvariable/wiki/Math#15-power)
      6. [MOD](https://github.com/argallmr/IDLmrvariable/wiki/Math#16-mod)
      7. [Pound](https://github.com/argallmr/IDLmrvariable/wiki/Math#17-pound)
