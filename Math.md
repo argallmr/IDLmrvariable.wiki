@@ -11,8 +11,9 @@ Another useful feature of MrVariables is that you can perform math operations on
      6. [MOD](https://github.com/argallmr/IDLmrvariable/wiki/Math#16-mod)
      7. [Pound](https://github.com/argallmr/IDLmrvariable/wiki/Math#17-pound)
      8. [Pound Pound](https://github.com/argallmr/IDLmrvariable/wiki/Math#18-pound-pound)
- 2. [Inner Product](https://github.com/argallmr/IDLmrvariable/wiki/Math#2-inner-product)
- 3. [Outer Product](https://github.com/argallmr/IDLmrvariable/wiki/Math#3-outer-product)
+ 2. [Array Truncation](https://github.com/argallmr/IDLmrvariable/wiki/Math#2-array-truncation)
+ 3. [Inner Product](https://github.com/argallmr/IDLmrvariable/wiki/Math#3-inner-product)
+ 4. [Outer Product](https://github.com/argallmr/IDLmrvariable/wiki/Math#4-outer-product)
 
 ------------------------------------------------------
 ## 1. Arithmetic
@@ -110,7 +111,106 @@ RESULT1     "Ones+Twos"    <121 (MRVARIABLE)>  INT      = Array[5]
 RESULT2     "Twos+Ones"    <127 (MRVARIABLE)>  INT      = Array[5]
 ```
 
-#### 1.1.4 Array Truncation
+------------------------------------------------------
+### 1.2 Subtraction
+
+Subtracting one array from another
+
+```
+;Define the data
+mrvar1 = MrVariable( [5,4,3,2,1] )
+mrvar2 = MrVariable( [1,1,1,1,1] )
+
+;Subtract the two variables
+result = mrvar1 - mrvar2
+
+;Show the results
+Print, result
+       4       3       2       1       0
+```
+
+------------------------------------------------------
+### 1.3 Multiplication
+
+Double the contents of a MrVariable
+
+```
+;Define the data
+mrvar1 = MrVariable( [8,3,5,1] )
+mrvar2 = MrVariable( 2 )
+
+;Subtract the two variables
+result = mrvar1 * mrvar2
+
+;Show the results
+Print, result
+      16       6      10       2
+```
+
+------------------------------------------------------
+### 1.4 Division
+
+Divide an array of even numbers by an array of odd numbers
+
+```
+;Define the data
+mrvar1 = MrVariable( [2.0, 4.0, 6.0, 8.0, 10.0] )
+mrvar2 = MrVariable( [1.0, 3.0, 5.0, 7.0,  9.0] )
+
+;Subtract the two variables
+result = mrvar1 / mrvar2
+
+;Show the results
+Print, result
+      2.00000      1.33333      1.20000      1.14286      1.11111
+```
+
+------------------------------------------------------
+### 1.5 MOD
+
+Modulus between two arrays
+
+```
+;Create the data
+mrvar1 = MrVariable( [0.1, 3.0, 10.0] )
+mrvar2 = MrVariable( [1.0, 2.0, 10.0] )
+
+;Take modulus
+result = mrvar1 MOD mrvar2
+
+;Show results
+Print, result
+     0.100000      1.00000      0.00000
+```
+
+------------------------------------------------------
+### 1.6 Power
+
+Raise a number to an increasing power
+
+```
+;Create data
+mrvar1 = MrVariable( 3 )
+mrvar2 = MrVariable( [0, 1, 2, 3, 4, 5] )
+
+;Raise to power
+result = mrvar1 ^ mrvar2
+
+;Show results
+       1       3       9      27      81     243
+```
+
+------------------------------------------------------
+### 1.7 Pound
+
+Rotate the y-unit vector 90 degrees about the x-axis
+
+------------------------------------------------------
+### 1.8 Pound Pound
+
+
+------------------------------------------------------
+## 2. Array Truncation
 
 In IDL, if two arrays of difference sizes are added together, the result is the size of the smaller array.
 
@@ -146,36 +246,10 @@ Help, result
 RESULT      "LongArray+ShortArray"   <151 (MRVARIABLE)>  INT      = Array[3]
 ```
 
-------------------------------------------------------
-### 1.2 Subtraction
-
 
 ------------------------------------------------------
-### 1.3 Multiplication
-
-
-------------------------------------------------------
-### 1.4 Division
-
+## 3. Inner Product
 
 ------------------------------------------------------
-### 1.5 MOD
-
-
-------------------------------------------------------
-### 1.6 Power
-
-
-------------------------------------------------------
-### 1.7 Pound
-
-
-------------------------------------------------------
-### 1.8 Pound Pound
-
-------------------------------------------------------
-## 2. Inner Product
-
-------------------------------------------------------
-## 3. Outer Product
+## 4. Outer Product
 adfaf
